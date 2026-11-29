@@ -1630,6 +1630,14 @@ def build():
         f.write(html)
     print("written:", OUT, len(html), "characters")
 
+    # GitHub Pages 入口：仓库根 index.html，用 <base> 指向「首关关卡」，
+    # 让页面里的相对路径（../游戏图片、音频、序幕）在根目录下也能正确解析。
+    pages_html = html.replace("<head>", '<head>\n<base href="首关关卡/">', 1)
+    pages_path = os.path.join(ROOT, "index.html")
+    with open(pages_path, "w", encoding="utf-8") as f:
+        f.write(pages_html)
+    print("written:", pages_path, len(pages_html), "characters")
+
 
 if __name__ == "__main__":
     build()
