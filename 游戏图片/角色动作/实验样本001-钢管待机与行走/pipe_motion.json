@@ -1,0 +1,248 @@
+{
+  "image": "pipe_motion.png",
+  "cellSize": [
+    48,
+    48
+  ],
+  "pivotPx": [
+    24,
+    32
+  ],
+  "pivotOrigin": "top-left",
+  "frames": {
+    "down_pipe_idle_00": {
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "down_pipe_idle_01": {
+      "x": 48,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "down_pipe_walk_00": {
+      "x": 96,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "down_pipe_walk_01": {
+      "x": 144,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_pipe_walk_02": {
+      "x": 192,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "down_pipe_walk_03": {
+      "x": 240,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_pipe_idle_00": {
+      "x": 0,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "left_pipe_idle_01": {
+      "x": 48,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "left_pipe_walk_00": {
+      "x": 96,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "left_pipe_walk_01": {
+      "x": 144,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_pipe_walk_02": {
+      "x": 192,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "left_pipe_walk_03": {
+      "x": 240,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_pipe_idle_00": {
+      "x": 0,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "right_pipe_idle_01": {
+      "x": 48,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "right_pipe_walk_00": {
+      "x": 96,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "right_pipe_walk_01": {
+      "x": 144,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_pipe_walk_02": {
+      "x": 192,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "right_pipe_walk_03": {
+      "x": 240,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_pipe_idle_00": {
+      "x": 0,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "up_pipe_idle_01": {
+      "x": 48,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 550
+    },
+    "up_pipe_walk_00": {
+      "x": 96,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "up_pipe_walk_01": {
+      "x": 144,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_pipe_walk_02": {
+      "x": 192,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 120
+    },
+    "up_pipe_walk_03": {
+      "x": 240,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    }
+  },
+  "animations": {
+    "down_pipe_idle": {
+      "frames": [
+        "down_pipe_idle_00",
+        "down_pipe_idle_01"
+      ],
+      "loop": true
+    },
+    "down_pipe_walk": {
+      "frames": [
+        "down_pipe_walk_00",
+        "down_pipe_walk_01",
+        "down_pipe_walk_02",
+        "down_pipe_walk_03"
+      ],
+      "loop": true
+    },
+    "left_pipe_idle": {
+      "frames": [
+        "left_pipe_idle_00",
+        "left_pipe_idle_01"
+      ],
+      "loop": true
+    },
+    "left_pipe_walk": {
+      "frames": [
+        "left_pipe_walk_00",
+        "left_pipe_walk_01",
+        "left_pipe_walk_02",
+        "left_pipe_walk_03"
+      ],
+      "loop": true
+    },
+    "right_pipe_idle": {
+      "frames": [
+        "right_pipe_idle_00",
+        "right_pipe_idle_01"
+      ],
+      "loop": true
+    },
+    "right_pipe_walk": {
+      "frames": [
+        "right_pipe_walk_00",
+        "right_pipe_walk_01",
+        "right_pipe_walk_02",
+        "right_pipe_walk_03"
+      ],
+      "loop": true
+    },
+    "up_pipe_idle": {
+      "frames": [
+        "up_pipe_idle_00",
+        "up_pipe_idle_01"
+      ],
+      "loop": true
+    },
+    "up_pipe_walk": {
+      "frames": [
+        "up_pipe_walk_00",
+        "up_pipe_walk_01",
+        "up_pipe_walk_02",
+        "up_pipe_walk_03"
+      ],
+      "loop": true
+    }
+  }
+}

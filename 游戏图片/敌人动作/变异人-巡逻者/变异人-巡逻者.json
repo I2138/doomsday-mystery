@@ -1,0 +1,655 @@
+{
+  "image": "变异人-巡逻者.png",
+  "cellSize": [
+    32,
+    32
+  ],
+  "pivotPx": [
+    16,
+    24
+  ],
+  "pivotOrigin": "top-left",
+  "frames": {
+    "down_idle_00": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "down_idle_01": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "down_walk_00": {
+      "x": 64,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "down_walk_01": {
+      "x": 96,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "down_walk_02": {
+      "x": 128,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "down_walk_03": {
+      "x": 160,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "down_attack_00": {
+      "x": 192,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "down_attack_01": {
+      "x": 224,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "down_attack_02": {
+      "x": 256,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "down_attack_03": {
+      "x": 288,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "down_death_00": {
+      "x": 320,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "down_death_01": {
+      "x": 352,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "down_death_02": {
+      "x": 384,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "down_death_03": {
+      "x": 416,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "down_death_04": {
+      "x": 448,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "down_death_05": {
+      "x": 480,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "down_death_06": {
+      "x": 512,
+      "y": 0,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_idle_00": {
+      "x": 0,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "left_idle_01": {
+      "x": 32,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "left_walk_00": {
+      "x": 64,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "left_walk_01": {
+      "x": 96,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "left_walk_02": {
+      "x": 128,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "left_walk_03": {
+      "x": 160,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "left_attack_00": {
+      "x": 192,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "left_attack_01": {
+      "x": 224,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "left_attack_02": {
+      "x": 256,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "left_attack_03": {
+      "x": 288,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "left_death_00": {
+      "x": 320,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_death_01": {
+      "x": 352,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_death_02": {
+      "x": 384,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_death_03": {
+      "x": 416,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_death_04": {
+      "x": 448,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_death_05": {
+      "x": 480,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "left_death_06": {
+      "x": 512,
+      "y": 32,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_idle_00": {
+      "x": 0,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "right_idle_01": {
+      "x": 32,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "right_walk_00": {
+      "x": 64,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "right_walk_01": {
+      "x": 96,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "right_walk_02": {
+      "x": 128,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "right_walk_03": {
+      "x": 160,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "right_attack_00": {
+      "x": 192,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "right_attack_01": {
+      "x": 224,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "right_attack_02": {
+      "x": 256,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "right_attack_03": {
+      "x": 288,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "right_death_00": {
+      "x": 320,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_death_01": {
+      "x": 352,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_death_02": {
+      "x": 384,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_death_03": {
+      "x": 416,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_death_04": {
+      "x": 448,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_death_05": {
+      "x": 480,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "right_death_06": {
+      "x": 512,
+      "y": 64,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_idle_00": {
+      "x": 0,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "up_idle_01": {
+      "x": 32,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 480
+    },
+    "up_walk_00": {
+      "x": 64,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "up_walk_01": {
+      "x": 96,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "up_walk_02": {
+      "x": 128,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "up_walk_03": {
+      "x": 160,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 110
+    },
+    "up_attack_00": {
+      "x": 192,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "up_attack_01": {
+      "x": 224,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "up_attack_02": {
+      "x": 256,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "up_attack_03": {
+      "x": 288,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 90
+    },
+    "up_death_00": {
+      "x": 320,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_death_01": {
+      "x": 352,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_death_02": {
+      "x": 384,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_death_03": {
+      "x": 416,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_death_04": {
+      "x": 448,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_death_05": {
+      "x": 480,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    },
+    "up_death_06": {
+      "x": 512,
+      "y": 96,
+      "w": 32,
+      "h": 32,
+      "durationMs": 100
+    }
+  },
+  "animations": {
+    "down_idle": {
+      "frames": [
+        "down_idle_00",
+        "down_idle_01"
+      ],
+      "loop": true
+    },
+    "down_walk": {
+      "frames": [
+        "down_walk_00",
+        "down_walk_01",
+        "down_walk_02",
+        "down_walk_03"
+      ],
+      "loop": true
+    },
+    "down_attack": {
+      "frames": [
+        "down_attack_00",
+        "down_attack_01",
+        "down_attack_02",
+        "down_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "down_death": {
+      "frames": [
+        "down_death_00",
+        "down_death_01",
+        "down_death_02",
+        "down_death_03",
+        "down_death_04",
+        "down_death_05",
+        "down_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    },
+    "left_idle": {
+      "frames": [
+        "left_idle_00",
+        "left_idle_01"
+      ],
+      "loop": true
+    },
+    "left_walk": {
+      "frames": [
+        "left_walk_00",
+        "left_walk_01",
+        "left_walk_02",
+        "left_walk_03"
+      ],
+      "loop": true
+    },
+    "left_attack": {
+      "frames": [
+        "left_attack_00",
+        "left_attack_01",
+        "left_attack_02",
+        "left_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "left_death": {
+      "frames": [
+        "left_death_00",
+        "left_death_01",
+        "left_death_02",
+        "left_death_03",
+        "left_death_04",
+        "left_death_05",
+        "left_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    },
+    "right_idle": {
+      "frames": [
+        "right_idle_00",
+        "right_idle_01"
+      ],
+      "loop": true
+    },
+    "right_walk": {
+      "frames": [
+        "right_walk_00",
+        "right_walk_01",
+        "right_walk_02",
+        "right_walk_03"
+      ],
+      "loop": true
+    },
+    "right_attack": {
+      "frames": [
+        "right_attack_00",
+        "right_attack_01",
+        "right_attack_02",
+        "right_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "right_death": {
+      "frames": [
+        "right_death_00",
+        "right_death_01",
+        "right_death_02",
+        "right_death_03",
+        "right_death_04",
+        "right_death_05",
+        "right_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    },
+    "up_idle": {
+      "frames": [
+        "up_idle_00",
+        "up_idle_01"
+      ],
+      "loop": true
+    },
+    "up_walk": {
+      "frames": [
+        "up_walk_00",
+        "up_walk_01",
+        "up_walk_02",
+        "up_walk_03"
+      ],
+      "loop": true
+    },
+    "up_attack": {
+      "frames": [
+        "up_attack_00",
+        "up_attack_01",
+        "up_attack_02",
+        "up_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "up_death": {
+      "frames": [
+        "up_death_00",
+        "up_death_01",
+        "up_death_02",
+        "up_death_03",
+        "up_death_04",
+        "up_death_05",
+        "up_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    }
+  },
+  "meta": {
+    "name": "变异人（巡逻者）",
+    "role": "首关商场卖场巡逻兵，正面路线威胁，可击退绕过",
+    "cell": 32,
+    "atlasColumns": 17,
+    "atlasRows": 4
+  }
+}

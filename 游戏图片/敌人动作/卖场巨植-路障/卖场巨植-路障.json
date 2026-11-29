@@ -1,0 +1,655 @@
+{
+  "image": "卖场巨植-路障.png",
+  "cellSize": [
+    48,
+    48
+  ],
+  "pivotPx": [
+    24,
+    42
+  ],
+  "pivotOrigin": "top-left",
+  "frames": {
+    "down_idle_00": {
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "down_idle_01": {
+      "x": 48,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "down_walk_00": {
+      "x": 96,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "down_walk_01": {
+      "x": 144,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "down_walk_02": {
+      "x": 192,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "down_walk_03": {
+      "x": 240,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "down_attack_00": {
+      "x": 288,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "down_attack_01": {
+      "x": 336,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "down_attack_02": {
+      "x": 384,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "down_attack_03": {
+      "x": 432,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "down_death_00": {
+      "x": 480,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_death_01": {
+      "x": 528,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_death_02": {
+      "x": 576,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_death_03": {
+      "x": 624,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_death_04": {
+      "x": 672,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_death_05": {
+      "x": 720,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "down_death_06": {
+      "x": 768,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_idle_00": {
+      "x": 0,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "left_idle_01": {
+      "x": 48,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "left_walk_00": {
+      "x": 96,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "left_walk_01": {
+      "x": 144,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "left_walk_02": {
+      "x": 192,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "left_walk_03": {
+      "x": 240,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "left_attack_00": {
+      "x": 288,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "left_attack_01": {
+      "x": 336,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "left_attack_02": {
+      "x": 384,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "left_attack_03": {
+      "x": 432,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "left_death_00": {
+      "x": 480,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_death_01": {
+      "x": 528,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_death_02": {
+      "x": 576,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_death_03": {
+      "x": 624,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_death_04": {
+      "x": 672,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_death_05": {
+      "x": 720,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "left_death_06": {
+      "x": 768,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_idle_00": {
+      "x": 0,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "right_idle_01": {
+      "x": 48,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "right_walk_00": {
+      "x": 96,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "right_walk_01": {
+      "x": 144,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "right_walk_02": {
+      "x": 192,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "right_walk_03": {
+      "x": 240,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "right_attack_00": {
+      "x": 288,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "right_attack_01": {
+      "x": 336,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "right_attack_02": {
+      "x": 384,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "right_attack_03": {
+      "x": 432,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "right_death_00": {
+      "x": 480,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_death_01": {
+      "x": 528,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_death_02": {
+      "x": 576,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_death_03": {
+      "x": 624,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_death_04": {
+      "x": 672,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_death_05": {
+      "x": 720,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "right_death_06": {
+      "x": 768,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_idle_00": {
+      "x": 0,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "up_idle_01": {
+      "x": 48,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 480
+    },
+    "up_walk_00": {
+      "x": 96,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "up_walk_01": {
+      "x": 144,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "up_walk_02": {
+      "x": 192,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "up_walk_03": {
+      "x": 240,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 110
+    },
+    "up_attack_00": {
+      "x": 288,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "up_attack_01": {
+      "x": 336,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "up_attack_02": {
+      "x": 384,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "up_attack_03": {
+      "x": 432,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 90
+    },
+    "up_death_00": {
+      "x": 480,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_death_01": {
+      "x": 528,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_death_02": {
+      "x": 576,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_death_03": {
+      "x": 624,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_death_04": {
+      "x": 672,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_death_05": {
+      "x": 720,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    },
+    "up_death_06": {
+      "x": 768,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "durationMs": 100
+    }
+  },
+  "animations": {
+    "down_idle": {
+      "frames": [
+        "down_idle_00",
+        "down_idle_01"
+      ],
+      "loop": true
+    },
+    "down_walk": {
+      "frames": [
+        "down_walk_00",
+        "down_walk_01",
+        "down_walk_02",
+        "down_walk_03"
+      ],
+      "loop": true
+    },
+    "down_attack": {
+      "frames": [
+        "down_attack_00",
+        "down_attack_01",
+        "down_attack_02",
+        "down_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "down_death": {
+      "frames": [
+        "down_death_00",
+        "down_death_01",
+        "down_death_02",
+        "down_death_03",
+        "down_death_04",
+        "down_death_05",
+        "down_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    },
+    "left_idle": {
+      "frames": [
+        "left_idle_00",
+        "left_idle_01"
+      ],
+      "loop": true
+    },
+    "left_walk": {
+      "frames": [
+        "left_walk_00",
+        "left_walk_01",
+        "left_walk_02",
+        "left_walk_03"
+      ],
+      "loop": true
+    },
+    "left_attack": {
+      "frames": [
+        "left_attack_00",
+        "left_attack_01",
+        "left_attack_02",
+        "left_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "left_death": {
+      "frames": [
+        "left_death_00",
+        "left_death_01",
+        "left_death_02",
+        "left_death_03",
+        "left_death_04",
+        "left_death_05",
+        "left_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    },
+    "right_idle": {
+      "frames": [
+        "right_idle_00",
+        "right_idle_01"
+      ],
+      "loop": true
+    },
+    "right_walk": {
+      "frames": [
+        "right_walk_00",
+        "right_walk_01",
+        "right_walk_02",
+        "right_walk_03"
+      ],
+      "loop": true
+    },
+    "right_attack": {
+      "frames": [
+        "right_attack_00",
+        "right_attack_01",
+        "right_attack_02",
+        "right_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "right_death": {
+      "frames": [
+        "right_death_00",
+        "right_death_01",
+        "right_death_02",
+        "right_death_03",
+        "right_death_04",
+        "right_death_05",
+        "right_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    },
+    "up_idle": {
+      "frames": [
+        "up_idle_00",
+        "up_idle_01"
+      ],
+      "loop": true
+    },
+    "up_walk": {
+      "frames": [
+        "up_walk_00",
+        "up_walk_01",
+        "up_walk_02",
+        "up_walk_03"
+      ],
+      "loop": true
+    },
+    "up_attack": {
+      "frames": [
+        "up_attack_00",
+        "up_attack_01",
+        "up_attack_02",
+        "up_attack_03"
+      ],
+      "loop": false,
+      "impactFrame": 2
+    },
+    "up_death": {
+      "frames": [
+        "up_death_00",
+        "up_death_01",
+        "up_death_02",
+        "up_death_03",
+        "up_death_04",
+        "up_death_05",
+        "up_death_06"
+      ],
+      "loop": false,
+      "holdLastFrame": true
+    }
+  },
+  "meta": {
+    "name": "卖场巨植（路障）",
+    "role": "商场地标级巨型植物，封堵直路，需破坏或绕行",
+    "cell": 48,
+    "atlasColumns": 17,
+    "atlasRows": 4
+  }
+}
