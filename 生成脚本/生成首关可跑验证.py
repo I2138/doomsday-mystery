@@ -187,7 +187,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <div id="err"></div>
 <main id="gate" aria-label="HOLLOW">
   <div id="cover-stage">
-    <img id="cover-art" src="HOLLOW-封面.png" alt="HOLLOW" width="1672" height="941" fetchpriority="high">
+    <img id="cover-art" src="HOLLOW-封面.webp" alt="HOLLOW" width="1672" height="941" fetchpriority="high">
     <div id="cover-menu">
       <div id="gate-main">
         <button id="new" disabled>正在载入</button>
@@ -245,20 +245,27 @@ window.addEventListener('resize', resize); resize();
 
 /* ---------------- 资源 ---------------- */
 const IMG = {};
+const PENDING = Object.create(null);
 function loadImg(key, src) {
-  return new Promise(res => {
+  if (IMG[key]) return Promise.resolve(IMG[key]);
+  if (PENDING[key]) return PENDING[key];
+  PENDING[key] = new Promise(res => {
     const im = new Image();
-    im.onload = () => { IMG[key] = im; res(); };
-    im.onerror = () => { IMG[key] = null; res(); };
+    im.decoding = 'async';
+    im.onload = () => { IMG[key] = im; delete PENDING[key]; res(im); };
+    im.onerror = () => { IMG[key] = null; delete PENDING[key]; res(null); };
     im.src = encodeURI(src);
   });
+  return PENDING[key];
 }
+/* 场景底图按需加载：先进场景再补图，避免开场一次性吞下所有底图 */
+function ensureBg(key) { return loadImg('bg_' + key, DATA.scenes[key].img); }
 
 /* ---------------- 音频 ---------------- */
 let audioOn = false;
 const AUD = { sfx: {}, voice: {} };
 let voiceEl = null, ambEl = null, gameAudio = null;
-function mkAudio(src) { const a = new Audio(encodeURI(src)); a.preload = 'auto'; return a; }
+function mkAudio(src) { const a = new Audio(encodeURI(src)); a.preload = 'metadata'; return a; }
 
 function sfx(name, vol) {
   if (!audioOn) return;
@@ -446,6 +453,7 @@ function feetBlocked(x, y) { return boxBlocked(x, y, feet.w, feet.h, feet.top); 
 function loadScene(key, from = null) {
   sc = DATA.scenes[key];
   scene = key;
+  ensureBg(key);
   const arrival = sc.exits.find(ex => ex.to === from)?.arrival || sc.spawn;
   [player.x, player.y] = arrival;
   player.dir = 'down';
@@ -1464,14 +1472,19 @@ function loop(now) {
 }
 
 (async function boot() {
-  const jobs = [];
-  for (const k of DATA.sceneOrder) jobs.push(loadImg('bg_' + k, DATA.scenes[k].img));
+  const first = DATA.sceneOrder[0];
+  const jobs = [ensureBg(first), loadImg('pickup', DATA.pickup), loadImg('cut', DATA.cut)];
   for (const atlas of [DATA.player, DATA.combat, DATA.pipe, ...Object.values(DATA.enemies)]) {
     jobs.push(loadImg(atlas.key, atlas.img));
   }
-  jobs.push(loadImg('pickup', DATA.pickup), loadImg('cut', DATA.cut));
   await Promise.all(jobs);
-  const missing = Object.keys(IMG).filter(key => !IMG[key]);
+  // 自检模式要把所有场景都拿到，正常模式先只等首场景，其余排队预热
+  if (location.hash.indexOf('selftest') >= 0) {
+    await Promise.all(DATA.sceneOrder.map(ensureBg));
+  }
+  const coreKeys = ['pickup', 'cut', DATA.player.key, DATA.combat.key, DATA.pipe.key,
+                    ...Object.values(DATA.enemies).map(a => a.key)];
+  const missing = coreKeys.filter(key => !IMG[key]);
   if (missing.length) {
     document.getElementById('new').textContent = '缺少游戏图片';
     document.getElementById('save-status').textContent = '请保留试玩页与「游戏图片」的目录结构。';
@@ -1486,6 +1499,14 @@ function loop(now) {
   for (const id of DATA.voiceIds) AUD.voice[id] = mkAudio('音频/voice/' + id + '.wav');
   ambEl = mkAudio('音频/sfx/amb.wav');
   ambEl.loop = true; ambEl.volume = 0.15;
+
+  // 后台顺序预热其余场景底图，间隔 260ms，不跟首屏抢带宽
+  let prefetchIndex = 1;
+  const prefetchNext = () => {
+    if (prefetchIndex >= DATA.sceneOrder.length) return;
+    ensureBg(DATA.sceneOrder[prefetchIndex++]).then(() => setTimeout(prefetchNext, 260));
+  };
+  if (location.hash.indexOf('selftest') < 0) setTimeout(prefetchNext, 300);
 
   const h = new URLSearchParams(location.hash.slice(1));
   testMode = h.has('selftest');
@@ -1597,7 +1618,7 @@ def build():
 
         scenes[name] = dict(
             name=display_name,
-            img=rel(f"{IMG_DIR}/场景背景/{name}.png"),
+            img=rel(f"{IMG_DIR}/场景背景/{name}.webp"),
             size=cj["size"], cell=cj["cell"], cols=cj["cols"], rows=cj["rows"],
             grid=cj["grid"], spawn=spawn, exits=exits, enemies=enemies, targets=[*exits, *targets],
         )
@@ -1618,7 +1639,7 @@ def build():
                                  ("plant", "卖场巨植-路障"))
         },
         pickup=f"{IMG_DIR}/角色动作/实验样本001-战斗与倒地/steel_pipe_pickup.png",
-        cut=f"{IMG_DIR}/场景背景/08B-首次撤离实验室短切.png",
+        cut=f"{IMG_DIR}/场景背景/08B-首次撤离实验室短切.webp",
         sfxIds=["step1", "step2", "step3", "attack", "hit", "hurt", "die",
                 "door", "paper", "alert", "wake"],
         voiceIds=["01_sys", "04_head", "05_echo", "06_six",
